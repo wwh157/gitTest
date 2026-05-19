@@ -1,0 +1,8 @@
+[
+{
+  "directory": "E:/zhuomian/test/gitTest/build",
+  "command": "F:\\TRAE\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\main.dir\\main.cpp.obj -c E:\\zhuomian\\test\\gitTest\\main.cpp",
+  "file": "E:/zhuomian/test/gitTest/main.cpp",
+  "output": "CMakeFiles/main.dir/main.cpp.obj"
+}
+]
